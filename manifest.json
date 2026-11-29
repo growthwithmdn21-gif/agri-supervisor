@@ -1,0 +1,17 @@
+{
+ "name": "कृषि पर्यवेक्षक 2027",
+ "short_name": "कृषि पर्यवेक्षक",
+ "description": "Agriculture Supervisor 2027 — नोट्स, MCQ, मॉक टेस्ट",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FBF7F1",
+ "theme_color": "#E8701E",
+ "lang": "hi",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
